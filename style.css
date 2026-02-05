@@ -1,0 +1,32 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #6fb3d2;
+    text-align: center;
+}
+
+header {
+    padding: 40px;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+p {
+    font-size: 18px;
+}
+
+button {
+    padding: 12px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    backgroung-color: #ffffff;
+}
+
+button.active {
+    background-color: #1e90ff;
+    color: white;
+}
